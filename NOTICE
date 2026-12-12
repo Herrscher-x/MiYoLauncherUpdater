@@ -1,0 +1,35 @@
+MiYoLauncherUpdater
+Copyright (C) 2026 Herrscher
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+本程序是以下项目的衍生作品，包含移植 / 改编自其的代码：
+
+    March7thAssistant
+    https://github.com/moesnow/March7thAssistant
+    Copyright (C) March7thAssistant 贡献者
+    Licensed under GNU General Public License v3.0
+
+移植范围：启动器自动化与按钮点击、截图与坐标换算、窗口/进程/输入处理、
+企业微信推送、启动器路径探测。
+
+主要修改：支持多游戏选择、新增「全部更新」编排（启动次数从 7 次降为 1+N 次）、
+重做推送策略（无更新不推送、支持按游戏分群）、新增图形界面、命令行入口、
+诊断模式与环境自检脚本。
+
+---
+
+本项目与米哈游（miHoYo / HoYoverse）无任何隶属关系。

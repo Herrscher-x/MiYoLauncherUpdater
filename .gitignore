@@ -1,0 +1,22 @@
+# ---- 构建产物 ----
+dist/
+build/
+release/
+
+# ---- 运行期生成（含用户配置与日志，不进仓库）----
+config.json
+logs/
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
